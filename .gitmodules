@@ -1,0 +1,4 @@
+[submodule "test-cmake-tools"]
+	path = test-cmake-tools
+	url = https://github.com/tbsuht/test-cmake-tools.git
+	branch = main
